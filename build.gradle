@@ -6,7 +6,10 @@ group = 'esperanza.ame'
 version = mod_version
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 repositories { mavenCentral() }
+def energyJar = file(providers.gradleProperty('energyFrameworkJar').getOrElse('libs/energy-framework-1.0.0.jar'))
+if (!energyJar.isFile()) { throw new GradleException('Energy Framework 1.0.0 JAR missing; see docs/architecture/energy-dependency.md') }
 dependencies {
+    implementation files(energyJar)
     testImplementation platform('org.junit:junit-bom:5.11.4')
     testImplementation 'org.junit.jupiter:junit-jupiter'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
