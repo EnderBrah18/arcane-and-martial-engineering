@@ -1,6 +1,8 @@
 package esperanza.ame;
 
 import esperanza.ame.energy.AmeEnergyTypes;
+import esperanza.ame.energy.EnergyDiagnostics;
+import net.neoforged.neoforge.common.NeoForge;
 import esperanza.ame.energy.IndividualEnergyData;
 import net.neoforged.bus.api.IEventBus;
 import com.mojang.logging.LogUtils;
@@ -15,6 +17,7 @@ public final class ArcaneMartialEngineering {
     public ArcaneMartialEngineering(IEventBus bus) {
         AmeEnergyTypes.register();
         IndividualEnergyData.register(bus);
+        NeoForge.EVENT_BUS.addListener(EnergyDiagnostics::register);
         LOGGER.info("Arcane and Martial Engineering foundation initialized");
     }
 }
