@@ -16,18 +16,11 @@ jobs:
           distribution: temurin
           java-version: '21'
       - uses: gradle/actions/setup-gradle@v4
-      - name: Require private dependency access
-        env:
-          ENERGY_TOKEN: ${{ secrets.ENERGY_FRAMEWORK_READ_TOKEN }}
+      - name: Download verified Energy Framework 1.0.0
         run: |
-          if [ -z "$ENERGY_TOKEN" ]; then echo "::error::Configure ENERGY_FRAMEWORK_READ_TOKEN (Actions read on energy-framework)"; exit 1; fi
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ secrets.ENERGY_FRAMEWORK_READ_TOKEN }}
-          repository: EnderBrah18/energy-framework
-          run-id: 47472497374
-          name: energy-framework-minecraft-1.21.1-neoforge
-          path: libs
+          mkdir -p libs
+          curl --fail --location --retry 3 --output libs/energy-framework-1.0.0.jar https://github.com/EnderBrah18/energy-framework/releases/download/v1.0.0/energy-framework-1.0.0.jar
+          echo 'cf8ce28b624893af57b4bf4c9241d97558e8a884816a146a6b9116f19d072db9  libs/energy-framework-1.0.0.jar' | sha256sum --check
       - name: Compile and test
         run: bash ./gradlew --no-daemon clean build
       - name: Verify tests and production JAR
