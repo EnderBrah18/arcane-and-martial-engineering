@@ -25,3 +25,6 @@ Atualizado em 2026-12-05.
 - Validação multiplayer ampliada.
 
 Não confundir versão da Energy Framework com versão do AME.
+
+## Pesquisa — 0.1.2 aprovada pelo proprietário
+- Protótipo da Mesa de Pesquisa e do Caderno de Campo com progresso persistente. Distribuição por estruturas e Despertar jogável são etapas posteriores.

@@ -33,3 +33,11 @@
 - Não commitar `.gradle/`, `build/`, arquivos de mundo, caches, segredos, credenciais ou lore privada não autorizada.
 - Manter `README.md`, `CHANGELOG.md`, `docs/development/progress.md` e `docs/development/decisions.md` atualizados conforme mudanças aprovadas.
 - Para alterações relevantes, informar o que mudou, o que foi testado, o que falta validar, limitações e impactos no roadmap.
+
+## Reutilização de APIs e referências externas
+
+- Antes de criar infraestrutura, consulte o acervo compartilhado de referências e verifique os recursos nativos do Minecraft e do NeoForge.
+- Avalie versão, licença, manutenção e dependências transitivas dos candidatos. Registre o que foi consultado, adotado e a função de cada dependência.
+- Uma referência no acervo não é autorização para adicionar o JAR, copiar código, alterar o original ou incorporar uma biblioteca à distribuição.
+- Fixe versões adotadas e resolva-as de modo reproduzível no Gradle, preferindo Maven oficial. O CI não pode depender de caminhos do computador do proprietário.
+- Mantenha as APIs próprias separadas das regras de conteúdo. Prefira adaptadores opcionais para integrações externas.

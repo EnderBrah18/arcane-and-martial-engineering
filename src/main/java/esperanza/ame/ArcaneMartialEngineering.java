@@ -2,6 +2,7 @@ package esperanza.ame;
 
 import esperanza.ame.energy.AmeEnergyTypes;
 import esperanza.ame.individual.CreationEvents;
+import esperanza.ame.research.Research;
 import esperanza.ame.individual.CreationNetwork;
 import esperanza.ame.individual.IndividualProfileData;
 import esperanza.ame.energy.EnergyDiagnostics;
@@ -21,6 +22,7 @@ public final class ArcaneMartialEngineering {
         AmeEnergyTypes.register();
         IndividualEnergyData.register(bus);
         IndividualProfileData.register(bus);
+        Research.register(bus);
         bus.addListener(CreationNetwork::register);
         NeoForge.EVENT_BUS.addListener(EnergyDiagnostics::register);
         NeoForge.EVENT_BUS.addListener(CreationEvents::onLogin);
