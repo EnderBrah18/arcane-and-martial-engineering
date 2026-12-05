@@ -66,3 +66,8 @@ tasks.named('test', Test) { useJUnitPlatform() }
  }
  sourceSets.main.resources.srcDir(testStructures)
  tasks.named('processResources') { dependsOn('generateTestStructure') }
+
+tasks.named('jar', Jar) {
+    exclude '**/IndividualEnergyGameTests.class'
+    exclude 'data/arcane_martial_engineering/structure/empty.nbt'
+}
