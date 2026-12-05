@@ -68,6 +68,6 @@ tasks.named('test', Test) { useJUnitPlatform() }
  tasks.named('processResources') { dependsOn('generateTestStructure') }
 
 tasks.named('jar', Jar) {
-    exclude '**/IndividualEnergyGameTests.class'
+    exclude '**/*GameTests.class'
     exclude 'data/arcane_martial_engineering/structure/empty.nbt'
 }

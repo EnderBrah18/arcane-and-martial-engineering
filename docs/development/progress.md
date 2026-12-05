@@ -27,3 +27,6 @@ Atualizado em 2026-12-05.
 - Validação multiplayer ampliada.
 
 Não confundir versão da Energy Framework com versão do AME.
+
+## Foundation C na branch de desenvolvimento
+- Implementação das quatro modalidades, ficha, persistência versionada e integração energética. Validação manual reservada ao proprietário.

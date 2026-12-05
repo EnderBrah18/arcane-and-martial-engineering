@@ -1,6 +1,9 @@
 package esperanza.ame;
 
 import esperanza.ame.energy.AmeEnergyTypes;
+import esperanza.ame.individual.CreationEvents;
+import esperanza.ame.individual.CreationNetwork;
+import esperanza.ame.individual.IndividualProfileData;
 import esperanza.ame.energy.EnergyDiagnostics;
 import net.neoforged.neoforge.common.NeoForge;
 import esperanza.ame.energy.IndividualEnergyData;
@@ -17,9 +20,12 @@ public final class ArcaneMartialEngineering {
     public ArcaneMartialEngineering(IEventBus bus) {
         AmeEnergyTypes.register();
         IndividualEnergyData.register(bus);
-        esperanza.ame.individual.IndividualProfileData.register(bus);
+        IndividualProfileData.register(bus);
+        bus.addListener(CreationNetwork::register);
         NeoForge.EVENT_BUS.addListener(EnergyDiagnostics::register);
-        NeoForge.EVENT_BUS.addListener(esperanza.ame.individual.CreationEvents::onLogin);
+        NeoForge.EVENT_BUS.addListener(CreationEvents::onLogin);
+        NeoForge.EVENT_BUS.addListener(CreationEvents::onRespawn);
+        NeoForge.EVENT_BUS.addListener(CreationEvents::onClone);
         LOGGER.info("Arcane and Martial Engineering foundation initialized");
     }
 }

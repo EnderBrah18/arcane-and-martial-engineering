@@ -17,3 +17,7 @@
 - Referências cosmológicas: volumes III, IV e V do Livro de Contos e Mitos.
 - Nenhuma versão jogável ou JAR do AME publicada.
 - As datas de implementação e os números de versão permanecem propostos, não confirmados.
+
+## 0.1.0 — Foundation C (branch de desenvolvimento)
+- Quatro modalidades de criação, ficha individual, persistência versionada e privacidade do modo desconhecido.
+- Capacidades experimentais, preservação de energia e identidade no respawn e compatibilidade com perfis intermediários.
