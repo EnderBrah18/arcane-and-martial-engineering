@@ -16,6 +16,10 @@ dependencies {
 }
 neoForge {
     version = neo_version
+    unitTest {
+        enable()
+        testedMod = mods.arcane_martial_engineering
+    }
     runs {
         client { client() }
         server { server(); programArgument '--nogui' }
