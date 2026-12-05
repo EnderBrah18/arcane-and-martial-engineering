@@ -8,7 +8,9 @@ import static org.junit.jupiter.api.Assertions.*;
 class EnergyTypesTest {
     @Test
     void registersDistinctTypesAndPreventsCrossTypeTransfer() {
-        AmeEnergyTypes.register();
+        if (esperanza.energy.EnergyFramework.globalRegistry().find(AmeEnergyTypes.MANA_ID).isEmpty()) {
+            AmeEnergyTypes.register();
+        }
         var mana = new Storage(AmeEnergyTypes.mana(), 100);
         var aura = new Storage(AmeEnergyTypes.aura(), 100);
         assertNotEquals(mana.type(), aura.type());
