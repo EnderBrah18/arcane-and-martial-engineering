@@ -13,8 +13,7 @@ Atualizado em 2026-12-05.
 
 - Foundation B integrada (PR #3, merge 4cccfa8dc9f39a71b37c050896ee339b90baee73). CI 47530812523 no commit 13f4d7f74d9e542deb4a980ebcfcd3dcd98a7c03: 6 testes unitários e 2 GameTests aprovados; usuário confirmou 14/14 testes manuais. Artefato 15936844050. Morte, respawn, regeneração, balanceamento e sincronização cliente fora do escopo.
 
-## Em desenvolvimento
-- Foundation C: individualização e criação de personagem em preparação.
+- Foundation C concluída. O proprietário validou o JAR do commit `4bf4d43263c7f901f5ca20545ec682777a575fab` (Actions 47535285125, artefato 15939326314). O CI aprovou 15 testes unitários e 4 GameTests.
 
 ## Em planejamento
 - W-01 — História Natural do Mundo.
@@ -22,11 +21,7 @@ Atualizado em 2026-12-05.
 - APIs adicionais, integrações e cronograma de implementação.
 
 ## Não iniciado
-- GameTests de gameplay além da fundação energética.
 - Implementação W-01...W-30, I-01...I-33, M-01...M-41.
 - Validação multiplayer ampliada.
 
 Não confundir versão da Energy Framework com versão do AME.
-
-## Foundation C na branch de desenvolvimento
-- Implementação das quatro modalidades, ficha, persistência versionada e integração energética. Validação manual reservada ao proprietário.
