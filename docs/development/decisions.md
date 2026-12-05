@@ -8,6 +8,10 @@
 - Energy Framework 1.0.0 é a API energética já desenvolvida.
 - Lore se baseia em Esperanza, com volumes III–V como referência.
 
+- Mod ID confirmado: `arcane_martial_engineering`.
+- Foundation A aprovada e integrada; desenvolvimento incremental A/B/C com CI remoto e aprovação manual.
+- Mana e Aura serão tipos do Energy Framework; Alma e Origem não são reservatórios energéticos.
+
 ## Propostas ainda revisáveis
 - 12 eras, 48 versões preliminares e escopo exato dos 104 sistemas.
 - Mundo ambientado após o Clarão Branco e formas de documentar a lore.
