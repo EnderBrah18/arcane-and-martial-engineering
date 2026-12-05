@@ -19,6 +19,7 @@ public final class ArcaneMartialEngineering {
         IndividualEnergyData.register(bus);
         esperanza.ame.individual.IndividualProfileData.register(bus);
         NeoForge.EVENT_BUS.addListener(EnergyDiagnostics::register);
+        NeoForge.EVENT_BUS.addListener(esperanza.ame.individual.CreationEvents::onLogin);
         LOGGER.info("Arcane and Martial Engineering foundation initialized");
     }
 }
