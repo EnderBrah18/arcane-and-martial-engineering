@@ -19,3 +19,10 @@ modId="neoforge"
 type="required"
 versionRange="[21.1.268,21.2)"
 side="BOTH"
+
+[[dependencies.arcane_martial_engineering]]
+modId="energy_framework"
+type="required"
+versionRange="[1.0.0,1.1.0)"
+ordering="AFTER"
+side="BOTH"
