@@ -12,6 +12,8 @@
 - Foundation A aprovada e integrada; desenvolvimento incremental A/B/C com CI remoto e aprovação manual.
 - Mana e Aura serão tipos do Energy Framework; Alma e Origem não são reservatórios energéticos.
 
+- Foundation B aprovada e integrada; quatro modalidades de criação aprovadas: livre, personalizada, aleatória e desconhecida. Predisposição não é destino; Origem não é selecionável.
+
 ## Propostas ainda revisáveis
 - 12 eras, 48 versões preliminares e escopo exato dos 104 sistemas.
 - Mundo ambientado após o Clarão Branco e formas de documentar a lore.
