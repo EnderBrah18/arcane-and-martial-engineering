@@ -1,5 +1,10 @@
 # Changelog — AME
 
+## 0.1.2 — Mesa de Pesquisa e Caderno de Campo — 2026-12-05
+- Moldura de criação com prévia da skin e descrições. Caderno de Campo com capa clicável, índice e incorporação de páginas na Mesa de Pesquisa.
+- Contorno transparente, seta de retorno com contraste e Esc contextual no caderno.
+- O proprietário aprovou o protótipo com essas correções no commit `e929f9c` (Actions 47545900566). Esta versão identifica a mesma implementação como 0.1.2.
+
 ## 0.1.0 — Foundation C — 2026-12-05
 - Quatro modalidades de criação, ficha individual, persistência versionada e privacidade do modo desconhecido.
 - Capacidades experimentais, preservação de energia e identidade no respawn e compatibilidade com perfis intermediários.
@@ -22,6 +27,3 @@
 - Referências cosmológicas: volumes III, IV e V do Livro de Contos e Mitos.
 - Nenhuma versão jogável ou JAR do AME publicada.
 - As datas de implementação e os números de versão permanecem propostos, não confirmados.
-
-## Em desenvolvimento
-- Moldura de criação com prévia da skin e descrições, Caderno de Campo e incorporação de páginas na Mesa de Pesquisa.
