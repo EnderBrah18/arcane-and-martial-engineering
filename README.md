@@ -5,10 +5,10 @@ Repositório privado de planejamento e desenvolvimento do AME, mod de fantasia s
 - **Minecraft:** Java Edition 1.21.1
 - **Mod loader:** NeoForge
 - **Linguagem:** Java 21
-- **Mod ID proposto:** `arcane_martial_engineering`
-- **Estado:** fase de planejamento; código do mod ainda não iniciado.
+- **Mod ID:** `arcane_martial_engineering`
+- **Estado:** 0.1.0 Foundation A integrada e validada; Foundation B em desenvolvimento.
 
-Documentação inicial será proposta em uma pull request. O roadmap é uma proposta versionada, não uma promessa de implementação ou datas.
+A Foundation A contém a infraestrutura Java/NeoForge, Gradle Wrapper e CI. Build de referência: Actions 47480756855; sete testes manuais aprovados pelo usuário. O roadmap é uma proposta versionada, não uma promessa de implementação ou datas.
 
 ## Princípios
 
