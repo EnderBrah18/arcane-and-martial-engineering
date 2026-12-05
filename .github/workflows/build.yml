@@ -1,0 +1,33 @@
+name: AME Foundation CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Compile and test
+        run: bash ./gradlew --no-daemon clean build
+      - name: Verify tests and production JAR
+        run: |
+          test -s build/test-results/test/TEST-esperanza.ame.FoundationTest.xml
+          grep -q 'tests="1"' build/test-results/test/TEST-esperanza.ame.FoundationTest.xml
+          jar tf build/libs/arcane-and-martial-engineering-0.1.0.jar > jar-contents.txt
+          grep -Fxq 'esperanza/ame/ArcaneMartialEngineering.class' jar-contents.txt
+          grep -Fxq 'META-INF/neoforge.mods.toml' jar-contents.txt
+          if grep -q 'FoundationTest.class' jar-contents.txt; then exit 1; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ame-foundation-minecraft-1.21.1-neoforge
+          path: build/libs/arcane-and-martial-engineering-0.1.0.jar
+          if-no-files-found: error
