@@ -6,7 +6,10 @@ group = 'esperanza.ame'
 version = mod_version
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 repositories { mavenCentral() }
+def energyJar = file(providers.gradleProperty('energyFrameworkJar').getOrElse('libs/energy-framework-1.0.0.jar'))
+if (!energyJar.isFile()) { throw new GradleException('Energy Framework 1.0.0 JAR missing; see docs/architecture/energy-dependency.md') }
 dependencies {
+    implementation files(energyJar)
     testImplementation platform('org.junit:junit-bom:5.11.4')
     testImplementation 'org.junit.jupiter:junit-jupiter'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
@@ -14,10 +17,18 @@ dependencies {
 neoForge {
     version = neo_version
     runs {
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'arcane_martial_engineering'
+        }
         client { client() }
         server { server(); programArgument '--nogui' }
     }
     mods { arcane_martial_engineering { sourceSet(sourceSets.main) } }
+    unitTest {
+        enable()
+        testedMod = mods.arcane_martial_engineering
+    }
 }
 tasks.named('processResources', ProcessResources) {
     inputs.property('modVersion', project.version)
@@ -25,3 +36,38 @@ tasks.named('processResources', ProcessResources) {
 }
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 tasks.named('test', Test) { useJUnitPlatform() }
+
+ // Generate a self-contained 5x4x5 air test structure in vanilla compressed NBT.
+ def testStructures = layout.buildDirectory.dir('generated/testStructures')
+ tasks.register('generateTestStructure') {
+     outputs.dir(testStructures)
+     doLast {
+         def file = testStructures.get().file('data/arcane_martial_engineering/structure/empty.nbt').asFile
+         file.parentFile.mkdirs()
+         file.withOutputStream { raw ->
+             new DataOutputStream(new java.util.zip.GZIPOutputStream(raw)).withCloseable { out ->
+                 out.writeByte(10); out.writeUTF('')
+                 out.writeByte(3); out.writeUTF('DataVersion'); out.writeInt(3955)
+                 out.writeByte(9); out.writeUTF('size'); out.writeByte(3); out.writeInt(3)
+                 [5,4,5].each { out.writeInt(it) }
+                 out.writeByte(9); out.writeUTF('palette'); out.writeByte(10); out.writeInt(1)
+                 out.writeByte(8); out.writeUTF('Name'); out.writeUTF('minecraft:air'); out.writeByte(0)
+                 out.writeByte(9); out.writeUTF('blocks'); out.writeByte(10); out.writeInt(100)
+                 (0..<5).each { x -> (0..<4).each { y -> (0..<5).each { z ->
+                     out.writeByte(9); out.writeUTF('pos'); out.writeByte(3); out.writeInt(3)
+                     [x,y,z].each { out.writeInt(it) }
+                     out.writeByte(3); out.writeUTF('state'); out.writeInt(0); out.writeByte(0)
+                 } } }
+                 out.writeByte(9); out.writeUTF('entities'); out.writeByte(10); out.writeInt(0)
+                 out.writeByte(0)
+             }
+         }
+     }
+ }
+ sourceSets.main.resources.srcDir(testStructures)
+ tasks.named('processResources') { dependsOn('generateTestStructure') }
+
+tasks.named('jar', Jar) {
+    exclude '**/IndividualEnergyGameTests.class'
+    exclude 'data/arcane_martial_engineering/structure/empty.nbt'
+}
