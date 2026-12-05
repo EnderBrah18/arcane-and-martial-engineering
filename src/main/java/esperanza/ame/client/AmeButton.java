@@ -26,6 +26,10 @@ final class AmeButton extends Button {
         graphics.fill(left + 1, top, left + width - 1, top + height, edge);
         graphics.fill(left, top + 1, left + width, top + height - 1, edge);
         graphics.fill(left + 1, top + 1, left + width - 1, top + height - 1, fill);
-        renderString(graphics, Minecraft.getInstance().font, parchment ? 0xFF37200F : 0xFFF8E5C1);
+        var font = Minecraft.getInstance().font;
+        if (parchment) {
+            graphics.drawString(font, getMessage(), left + (width - font.width(getMessage())) / 2,
+                top + (height - font.lineHeight) / 2, 0xFF37200F, false);
+        } else renderString(graphics, font, 0xFFF8E5C1);
     }
 }

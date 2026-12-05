@@ -45,7 +45,7 @@ final class FieldJournalScreen extends Screen {
         }
 
         boolean index = view == View.INDEX;
-        addRenderableWidget(new JournalLink(left + 12, top + bookHeight - 29, 22, 19,
+        addRenderableWidget(new JournalLink(left + bookWidth / 18, top + bookHeight - bookHeight / 11 - 18, 26, 21,
             Component.translatable(index ? "ame.journal.cover" : "ame.journal.index"), true,
             () -> show(index ? View.COVER : View.INDEX)));
         if (!index) return;
@@ -139,6 +139,12 @@ final class FieldJournalScreen extends Screen {
         }
     }
 
+    @Override
+    public void onClose() {
+        if (view == View.CHAPTER) show(View.INDEX);
+        else super.onClose();
+    }
+
     @Override public void renderBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {}
     @Override public boolean isPauseScreen() { return false; }
 
@@ -156,16 +162,18 @@ final class FieldJournalScreen extends Screen {
 
         @Override
         protected void renderWidget(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
-            if (arrow) {
-                int x = getX();
-                int y = getY() + 4;
-                int color = isHoveredOrFocused() ? 0xFF965018 : 0xFF67431E;
-                graphics.fill(x + 3, y + 5, x + 18, y + 9, color);
-                for (int i = 0; i < 6; i++) {
-                    graphics.fill(x + 8 - i, y + i, x + 10 - i, y + 14 - i, color);
+            if (!arrow) return;
+            int x = getX() + 2;
+            int y = getY() + 3;
+            int gold = isHoveredOrFocused() ? 0xFFFFD788 : 0xFFE0A34F;
+            for (int row = 0; row < 15; row++) {
+                int inset = Math.abs(7 - row);
+                int end = row >= 4 && row <= 10 ? 21 : 10;
+                graphics.fill(x + inset, y + row, x + end, y + row + 1, 0xFF402715);
+                if (row > 0 && row < 14) {
+                    int insideEnd = row >= 5 && row <= 9 ? 20 : 9;
+                    graphics.fill(x + inset + 2, y + row, x + insideEnd, y + row + 1, gold);
                 }
-            } else if (isHoveredOrFocused()) {
-                graphics.renderOutline(getX(), getY(), width, height, 0xBDA36B39);
             }
         }
 

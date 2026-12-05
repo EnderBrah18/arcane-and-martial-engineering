@@ -7,7 +7,7 @@ A Mesa de Pesquisa usa temporariamente o modelo da estante vanilla. Use-a para r
 ## Primeira validação manual
 
 - Combine uma estante, papel e bolsa de tinta para criar a Mesa de Pesquisa. Coloque-a e interaja com a mão vazia. Confira o recebimento do caderno. Reabra a mesa e confira que ela não entrega outro.
-- Abra o caderno pelo item. Clique na capa, no capítulo Despertar e nas setas de retorno.
+- Abra o caderno pelo item. Clique na capa e no capítulo Despertar. Pressione Esc e confira o retorno ao índice. No índice, Esc fecha o caderno e a seta dourada volta à capa. Verifique se o mundo aparece ao redor do contorno da capa e do papel, e se os nomes dos capítulos são legíveis.
 - Combine papel com fragmento de ametista para obter a página de Mana e Aura. Use-a na Mesa de Pesquisa e confira a leitura liberada. Use uma segunda cópia e confira que ela não é consumida.
 - As outras receitas temporárias usam papel com ferro bruto, bússola, pena ou sementes de trigo para Minérios, Biomas, Fauna e Flora respectivamente. O caderno também pode ser recuperado combinando papel e livro.
 - Salve e reabra o mundo, morra e renasça. Confira que páginas incorporadas permanecem disponíveis. Em um mundo novo, confira os quatro modos da criação, as descrições após trocar opções, a prévia, os botões de revisão e a escala da interface.
