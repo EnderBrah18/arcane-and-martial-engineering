@@ -1,5 +1,10 @@
 # Changelog — AME
 
+## 0.1.0 — Foundation C — 2026-12-05
+- Quatro modalidades de criação, ficha individual, persistência versionada e privacidade do modo desconhecido.
+- Capacidades experimentais, preservação de energia e identidade no respawn e compatibilidade com perfis intermediários.
+- JAR do commit `4bf4d43263c7f901f5ca20545ec682777a575fab` aprovado pelo proprietário. GitHub Actions 47535285125 com 15 testes unitários e 4 GameTests aprovados.
+
 ## 0.1.0 — Foundation B — 2026-12-05
 - Mana/Aura independentes, attachments persistentes e comandos administrativos /ametest.
 - Foundation B integrada (PR #3, merge 4cccfa8dc9f39a71b37c050896ee339b90baee73). CI 47530812523 no commit 13f4d7f74d9e542deb4a980ebcfcd3dcd98a7c03: 6 testes unitários e 2 GameTests aprovados; usuário confirmou 14/14 testes manuais. Artefato 15936844050. Morte, respawn, regeneração, balanceamento e sincronização cliente fora do escopo.

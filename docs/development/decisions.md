@@ -24,3 +24,10 @@
 
 ## Política
 Não converter proposta em decisão confirmada apenas por ter sido escrita no `ROADMAP.md`. Registrar aprovação explícita e alterações relevantes neste arquivo.
+
+## Decisões experimentais da Foundation C
+- O proprietário validou o JAR da Foundation C e autorizou o fechamento da versão 0.1.0.
+- Catálogo inicial de identificação sem efeitos mecânicos e geração uniforme no servidor.
+- Mana e Aura independentes, ambas iniciando em 0/100 quando ausentes.
+- Preservação integral da identidade e dos reservatórios no respawn até a política definitiva de morte.
+- Consulta em I (remapeável) e migração determinística do perfil intermediário. Detalhes em foundation-c.md.
