@@ -377,7 +377,7 @@ Sem exigência de JDK local. Validação: geração, distribuição de recursos,
 - [ ] Contract API
 - [ ] Avaliação Equipment Framework
 - [ ] Avaliação Impossible Geometry
-- [ ] Repositório e ambiente de desenvolvimento
+- [x] Repositório e ambiente de desenvolvimento
 ### Implementação
 - [ ] Era I — Fundação
 - [ ] Era II — Natureza
@@ -398,4 +398,6 @@ Próximo trabalho: W-01 — História Natural do Mundo. Definir a natureza antes
 
 Permanecem abertas: morte e respawn; formação procedural e escolha consciente da Origem; critérios da Primeira Abertura; cultivação e limites; recuperação espiritual; Anti-Mana; implementação de ecologia regional; viabilidade espacial; destino de Mythweaver; catálogos de conteúdo e direção artística.
 
-Este roadmap preserva o planejamento da conversa, não substitui os volumes originais de lore nem constitui especificação técnica definitiva. As 48 versões, nomes, escopos e dependências são propostas revisáveis. O repositório AME foi inicializado apenas com documentação. A implementação do mod ainda não começou. Energy Framework concluída com limitação conhecida de validação multiplayer real com dois clientes pendente. A antecipação de testes contínuos é uma clarificação de planejamento, não uma implementação.
+Este roadmap preserva o planejamento da conversa, não substitui os volumes originais de lore nem constitui especificação técnica definitiva. As 48 versões, nomes, escopos e dependências são propostas revisáveis. O repositório AME contém Foundations A e B integradas e validadas; Foundation C em preparação. Energy Framework concluída com limitação conhecida de validação multiplayer real com dois clientes pendente. A antecipação de testes contínuos é uma clarificação de planejamento, não uma implementação.
+
+Foundation B integrada (PR #3, merge 4cccfa8dc9f39a71b37c050896ee339b90baee73). CI 47530812523 no commit 13f4d7f74d9e542deb4a980ebcfcd3dcd98a7c03: 6 testes unitários e 2 GameTests aprovados; usuário confirmou 14/14 testes manuais. Artefato 15936844050. Morte, respawn, regeneração, balanceamento e sincronização cliente fora do escopo.
