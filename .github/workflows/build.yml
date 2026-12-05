@@ -16,16 +16,30 @@ jobs:
           distribution: temurin
           java-version: '21'
       - uses: gradle/actions/setup-gradle@v4
+      - name: Require private dependency access
+        env:
+          ENERGY_TOKEN: ${{ secrets.ENERGY_FRAMEWORK_READ_TOKEN }}
+        run: |
+          if [ -z "$ENERGY_TOKEN" ]; then echo "::error::Configure ENERGY_FRAMEWORK_READ_TOKEN (Actions read on energy-framework)"; exit 1; fi
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.ENERGY_FRAMEWORK_READ_TOKEN }}
+          repository: EnderBrah18/energy-framework
+          run-id: 47472497374
+          name: energy-framework-minecraft-1.21.1-neoforge
+          path: libs
       - name: Compile and test
         run: bash ./gradlew --no-daemon clean build
       - name: Verify tests and production JAR
         run: |
           test -s build/test-results/test/TEST-esperanza.ame.FoundationTest.xml
           grep -q 'tests="1"' build/test-results/test/TEST-esperanza.ame.FoundationTest.xml
+          test -s build/test-results/test/TEST-esperanza.ame.EnergyTypesTest.xml
+          grep -q 'tests="1"' build/test-results/test/TEST-esperanza.ame.EnergyTypesTest.xml
           jar tf build/libs/arcane-and-martial-engineering-0.1.0.jar > jar-contents.txt
           grep -Fxq 'esperanza/ame/ArcaneMartialEngineering.class' jar-contents.txt
           grep -Fxq 'META-INF/neoforge.mods.toml' jar-contents.txt
-          if grep -q 'FoundationTest.class' jar-contents.txt; then exit 1; fi
+          if grep -Eq 'FoundationTest.class|EnergyTypesTest.class|^esperanza/energy/' jar-contents.txt; then exit 1; fi
       - uses: actions/upload-artifact@v4
         with:
           name: ame-foundation-minecraft-1.21.1-neoforge
