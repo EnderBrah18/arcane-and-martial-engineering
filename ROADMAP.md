@@ -1,9 +1,9 @@
 # Arcane and Martial Engineering — Roadmap Geral
 
-**Revisão:** 1.0 preliminar | **Estado:** planejamento, implementação não iniciada
+**Revisão:** 1.0 preliminar | **Estado:** Foundation A integrada; Foundation B em desenvolvimento
 
 ## 1. Identidade e escopo
-AME é um mod de fantasia sistêmica baseado em Esperanza: biodiversidade, exploração, cultivação, magia e engenharia. Minecraft Java 1.21.1, NeoForge, Java 21. Mod ID proposto: `arcane_martial_engineering`. Repositório independente privado e distribuição JAR planejados. Mythweaver permanece uma expansão candidata, com sua incorporação ou separação ainda em avaliação.
+AME é um mod de fantasia sistêmica baseado em Esperanza: biodiversidade, exploração, cultivação, magia e engenharia. Minecraft Java 1.21.1, NeoForge, Java 21. Mod ID: `arcane_martial_engineering`. Repositório independente privado e distribuição JAR planejados. Mythweaver permanece uma expansão candidata, com sua incorporação ou separação ainda em avaliação.
 
 O mundo deve ser interessante mesmo para quem nunca pratica magia. A progressão nômade e sedentária são igualmente válidas; bases oferecem escala e automação, não acesso obrigatório ao mod.
 
