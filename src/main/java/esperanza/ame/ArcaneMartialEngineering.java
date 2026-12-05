@@ -1,5 +1,6 @@
 package esperanza.ame;
 
+import esperanza.ame.energy.AmeEnergyTypes;
 import com.mojang.logging.LogUtils;
 import net.neoforged.fml.common.Mod;
 import org.slf4j.Logger;
@@ -10,6 +11,7 @@ public final class ArcaneMartialEngineering {
     private static final Logger LOGGER = LogUtils.getLogger();
 
     public ArcaneMartialEngineering() {
+        AmeEnergyTypes.register();
         LOGGER.info("Arcane and Martial Engineering foundation initialized");
     }
 }
