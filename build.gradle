@@ -16,15 +16,19 @@ dependencies {
 }
 neoForge {
     version = neo_version
-    unitTest {
-        enable()
-        testedMod = mods.arcane_martial_engineering
-    }
     runs {
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'arcane_martial_engineering'
+        }
         client { client() }
         server { server(); programArgument '--nogui' }
     }
     mods { arcane_martial_engineering { sourceSet(sourceSets.main) } }
+    unitTest {
+        enable()
+        testedMod = mods.arcane_martial_engineering
+    }
 }
 tasks.named('processResources', ProcessResources) {
     inputs.property('modVersion', project.version)
