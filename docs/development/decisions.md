@@ -1,0 +1,20 @@
+# Registro de decisões
+
+## Confirmadas pelo projeto
+- AME combina Mana Ecosystem, Martial Ascension, Arcane Engineering e Divine Contracts em um mod.
+- Três pilares de Game Design: **O Mundo**, **O Indivíduo**, **A Manipulação**.
+- O Mundo deve incluir fauna, flora, minérios, biomas e biodiversidade; oferecer progressão atrativa para exploradores e nômades.
+- Minecraft Java 1.21.1, NeoForge, Java 21 e repositório privado independente.
+- Energy Framework 1.0.0 é a API energética já desenvolvida.
+- Lore se baseia em Esperanza, com volumes III–V como referência.
+
+## Propostas ainda revisáveis
+- 12 eras, 48 versões preliminares e escopo exato dos 104 sistemas.
+- Mundo ambientado após o Clarão Branco e formas de documentar a lore.
+- Relação definitiva de Mythweaver com o AME.
+- Equipment Framework e Impossible Geometry como dependências.
+- Mecânicas específicas da Origem, morte/respawn, Anti-Mana, ecologia simulada e artes espaciais.
+- Critérios e sequência de desbloqueio das funcionalidades.
+
+## Política
+Não converter proposta em decisão confirmada apenas por ter sido escrita no `ROADMAP.md`. Registrar aprovação explícita e alterações relevantes neste arquivo.
