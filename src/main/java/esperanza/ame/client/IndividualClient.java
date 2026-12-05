@@ -3,6 +3,7 @@ package esperanza.ame.client;
 import com.mojang.blaze3d.platform.InputConstants;
 import esperanza.ame.ArcaneMartialEngineering;
 import esperanza.ame.individual.CreationNetwork;
+import esperanza.ame.research.Research;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.ReceivingLevelScreen;
@@ -25,6 +26,7 @@ public final class IndividualClient {
         bus.addListener(this::registerKeys);
         NeoForge.EVENT_BUS.addListener(this::onTick);
         CreationNetwork.setClientReceiver(this::receive);
+        Research.setClientReceiver(packet -> Minecraft.getInstance().setScreen(new FieldJournalScreen(packet.chapters())));
     }
 
     private void registerKeys(RegisterKeyMappingsEvent event) {

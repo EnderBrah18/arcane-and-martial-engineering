@@ -22,3 +22,6 @@
 - Referências cosmológicas: volumes III, IV e V do Livro de Contos e Mitos.
 - Nenhuma versão jogável ou JAR do AME publicada.
 - As datas de implementação e os números de versão permanecem propostos, não confirmados.
+
+## Em desenvolvimento
+- Moldura de criação com prévia da skin e descrições, Caderno de Campo e incorporação de páginas na Mesa de Pesquisa.

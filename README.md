@@ -30,3 +30,5 @@ Foundation B integrada (PR #3, merge 4cccfa8dc9f39a71b37c050896ee339b90baee73). 
 
 ## Foundation C
 A versão 0.1.0 inclui a criação individual, a ficha de consulta e a integração com reservatórios. Consulte [a especificação](docs/development/foundation-c.md) e [o roteiro manual](docs/development/foundation-c-testing.md).
+
+O protótipo de pesquisa apresenta a nova moldura da criação, o Caderno de Campo com capítulos e a Mesa de Pesquisa com visual temporário. Consulte [o roteiro de validação](docs/development/research-journal.md).

@@ -31,3 +31,6 @@ Não converter proposta em decisão confirmada apenas por ter sido escrita no `R
 - Mana e Aura independentes, ambas iniciando em 0/100 quando ausentes.
 - Preservação integral da identidade e dos reservatórios no respawn até a política definitiva de morte.
 - Consulta em I (remapeável) e migração determinística do perfil intermediário. Detalhes em foundation-c.md.
+
+## Pesquisa experimental
+- Mesa de Pesquisa com modelo vanilla provisório, página inicial de Despertar e índice por capítulo. As páginas pertencem ao histórico do jogador e são incorporadas na mesa.
